@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Handlee", cursive;
+    color: white;
+    text-decoration: none;
+}
+
+body {
+    background-color: black;
+}
+
+.header {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__wrapper {
+    width: 90%;
+    max-width: 1200px;
+}
+
+.header__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.nav .link {
+    margin-left: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav .link:hover {
+    color: #b300ff;
+}
+
+.family__section {
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.family__section div {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(179, 0, 255, 0.4);
+    transition: 0.3s ease;
+}
+
+.family__section div:hover {
+    transform: translateY(-10px);
+}
+
+.family__section img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #b300ff;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.family__section img:hover {
+    transform: scale(1.05);
+}
+
+.family__section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.family__section p {
+    font-size: 16px;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.oila {
+    border: 20px solid red;
+    box-shadow: 0 0 25px red;
+    margin-bottom: 100px;
+    border-radius: 25%;
+}
+
+.oila img {
+    width: 100%;
+    border-radius: 25%;
+}
+
+.family__section {
+    margin-bottom: 100px;
+}
+
+.men p {
+    margin-bottom: 10px;
+}
+
+[data-aos] {
+    transition: all 0.8s ease;
+}

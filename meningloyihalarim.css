@@ -1,0 +1,97 @@
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Handlee", cursive;
+    color: white;
+
+}
+
+.header {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__wrapper {
+    width: 90%;
+    max-width: 1200px;
+}
+
+.header__top {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.nav .link {
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav .link:hover {
+    color: #b300ff;
+}
+
+.loyihalarim {
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loyihalarim__wrapper {
+    width: 90%;
+    max-width: 1000px;
+}
+
+.loyihalarim__list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 0;
+    margin: 0;
+}
+
+.loyihalarim__items {
+    background-color: #111;
+    border: 2px solid #444;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.loyihalarim__items:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.2);
+    border-color: #888;
+}
+
+.loyihalarim__items img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 2px solid #444;
+}
+
+.loyihalarim__items h2 {
+    margin: 15px 0;
+    font-size: 1.5em;
+    letter-spacing: 1px;
+    color: #f5f5f5;
+}
+
+.loyihalarim__items button {
+    background-color: red;
+    border-radius: 20px;
+}
